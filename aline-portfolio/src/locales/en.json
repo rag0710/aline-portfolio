@@ -1,0 +1,77 @@
+{
+  "navbar": {
+    "logo": "ALINE",
+    "projects": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Let's talk"
+  },
+  "hero": {
+    "title": "Elegant product. Impactful execution.",
+    "subtitle": "Product Manager specialized in data and AI, transforming insights into measurable results",
+    "case": "AI Hub: +58% speed in deliverables",
+    "viewProjects": "See work",
+    "contactMe": "Contact me"
+  },
+  "approach": {
+    "title": "Approach",
+    "subtitle": "Methodology based on clarity, standards and speed",
+    "points": [
+      "Data-driven structure",
+      "Roadmaps linked to value metrics",
+      "AI to accelerate discovery, documentation and testing"
+    ],
+    "metric": "+25% conversion in proposals"
+  },
+  "projects": {
+    "title": "Work",
+    "viewDetails": "See details",
+    "presentation": "Deck",
+    "items": [
+      {
+        "title": "Bradesco Seguros",
+        "subtitle": "Contract Governance",
+        "result": "+55% setup agility",
+        "description": "Implementation of governance system for contracts, optimizing processes and reducing setup time."
+      },
+      {
+        "title": "Equifax",
+        "subtitle": "GCP Migration",
+        "result": "BA + Data",
+        "description": "Leadership in infrastructure migration to Google Cloud Platform, including business analysis and data."
+      },
+      {
+        "title": "Neoenergia",
+        "subtitle": "Banco do Brasil API Integration",
+        "result": "Treasury + BI",
+        "description": "Development of integration with Banco do Brasil API for treasury processes and BI optimization."
+      },
+      {
+        "title": "Santander",
+        "subtitle": "Effectiveness Lighthouse",
+        "result": "Audit & Analytics",
+        "description": "Creation of effectiveness dashboard focused on audit and data analysis for decision making."
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "description": "7+ years in banking and energy, focused on data, automation and AI. Fluent in PT/EN/ES.",
+    "skills": "Roadmaps, KPIs, Jira, Power BI, AWS, GCP, Evidence-based Discovery",
+    "availability": "Available for international and remote positions"
+  },
+  "marquee": {
+    "skills": "Jira • Confluence • Power BI • SQL • AWS • GCP • Automation • Discovery • OKRs • Roadmaps • AI Copilots"
+  },
+  "contact": {
+    "title": "Let's build something great.",
+    "subtitle": "I respond within 24 business hours.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "downloadCV": "Download CV"
+  },
+  "footer": {
+    "copyright": "© 2024 Aline Torres. All rights reserved."
+  }
+}
+

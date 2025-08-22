@@ -1,0 +1,77 @@
+{
+  "navbar": {
+    "logo": "ALINE",
+    "projects": "Projetos",
+    "about": "Sobre",
+    "contact": "Contato",
+    "cta": "Vamos conversar"
+  },
+  "hero": {
+    "title": "Produto elegante. Execução de impacto.",
+    "subtitle": "Product Manager especializada em dados e IA, transformando insights em resultados mensuráveis",
+    "case": "Hub de IA: +58% velocidade em entregáveis",
+    "viewProjects": "Ver projetos",
+    "contactMe": "Fale comigo"
+  },
+  "approach": {
+    "title": "Abordagem",
+    "subtitle": "Metodologia baseada em clareza, padrão e velocidade",
+    "points": [
+      "Estrutura orientada a dados",
+      "Roadmaps ligados a métricas de valor",
+      "IA para acelerar discovery, documentação e testes"
+    ],
+    "metric": "+25% conversão em propostas"
+  },
+  "projects": {
+    "title": "Projetos",
+    "viewDetails": "Ver detalhes",
+    "presentation": "Apresentação",
+    "items": [
+      {
+        "title": "Bradesco Seguros",
+        "subtitle": "Governança de Contratos",
+        "result": "+55% agilidade setup",
+        "description": "Implementação de sistema de governança para contratos, otimizando processos e reduzindo tempo de configuração."
+      },
+      {
+        "title": "Equifax",
+        "subtitle": "Migração para GCP",
+        "result": "BA + Dados",
+        "description": "Liderança na migração de infraestrutura para Google Cloud Platform, incluindo análise de negócios e dados."
+      },
+      {
+        "title": "Neoenergia",
+        "subtitle": "Integração API Banco do Brasil",
+        "result": "Tesouraria + BI",
+        "description": "Desenvolvimento de integração com API do Banco do Brasil para otimização de processos de tesouraria e BI."
+      },
+      {
+        "title": "Santander",
+        "subtitle": "Farol de Efetividade",
+        "result": "Audit & Analytics",
+        "description": "Criação de dashboard de efetividade com foco em auditoria e análise de dados para tomada de decisão."
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre",
+    "description": "7+ anos em bancos e energia, com foco em dados, automação e IA. Fluente em PT/EN/ES.",
+    "skills": "Roadmaps, KPIs, Jira, Power BI, AWS, GCP, Discovery baseado em evidências",
+    "availability": "Disponível para vagas internacionais e remotas"
+  },
+  "marquee": {
+    "skills": "Jira • Confluence • Power BI • SQL • AWS • GCP • Automação • Discovery • OKRs • Roadmaps • AI Copilots"
+  },
+  "contact": {
+    "title": "Vamos construir algo grande.",
+    "subtitle": "Respondo em até 24h úteis.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "downloadCV": "Download CV"
+  },
+  "footer": {
+    "copyright": "© 2024 Aline Torres. Todos os direitos reservados."
+  }
+}
+
